@@ -8,6 +8,10 @@ Explainer video of the physics of intelligence:
 
 https://www.youtube.com/watch?v=hHBw4qrJS9I
 
+Thoroughly emphasized video playlist of the next computing paradigm that includes the exclusively defined Physics of Intelligence:
+
+https://www.youtube.com/watch?v=aFPjyh6ggxA&list=PLa0yCGNC5qtE
+
 Enabled By Geometric Reasoning:
 
 https://github.com/aevov/Worlds-Only-Geometric-Reasoning-Protocol
