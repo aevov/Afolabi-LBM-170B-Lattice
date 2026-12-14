@@ -175,11 +175,11 @@ items, and records each of those terms in the 2026 items.
 The substrate this repository describes sits under a platform designation the estate carries in a record of its
 own, [aevov/opensi](https://github.com/aevov/opensi), rendered as a Space at
 [wpwakanda/opensi](https://huggingface.co/spaces/wpwakanda/opensi). Its
-[DESIGNATION.md](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md) is
-read here at commit `ec442ce2111a04d607ee997af6a224718d6d098e`: 3,901 bytes, SHA-256
-`8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`. The copy served from
-`https://raw.githubusercontent.com/aevov/opensi/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md` read the
-same 3,901 bytes and the same digest on 2026-12-14. The Space answers HTTP 200 at its project root
+[DESIGNATION.md](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md) is
+read here at commit `eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0`: 8,681 bytes, SHA-256
+`4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`. The copy served from
+`https://raw.githubusercontent.com/aevov/opensi/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md` read the
+same 8,681 bytes and the same digest on 2026-12-14. The Space answers HTTP 200 at its project root
 `https://huggingface.co/spaces/wpwakanda/opensi`, and its pages are read at
 [index.html](https://wpwakanda-opensi.static.hf.space/index.html) and
 [conditions.html](https://wpwakanda-opensi.static.hf.space/conditions.html), both HTTP 200: a page suffix added to
@@ -205,7 +205,7 @@ words "SI" or "Open SI", so general, commercial and political use of those words
 The estate holds none of the seven conventional labels for the name, being `.com`, `.io`, `.ai`, `.net`, `.org`,
 `.dev` and `.app`, and the record's inventory reads all seven resolving to registrations this estate does not hold,
 so nothing here says the name is absent from the domain system. What that inventory states is narrower, and it is
-[NAME-INVENTORY.md:78](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/NAME-INVENTORY.md#L78)
+[NAME-INVENTORY.md:78](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/NAME-INVENTORY.md#L78)
 read on 2026-12-14: `.quantum` and `.q` carry no delegation in the root, so the absence of `opensi.quantum` from
 the domain system is a property of those top-level labels and not of the string `opensi`, and the ask for
 `opensi.q` at the resolve route returned no connection, so no answer was returned to grade. The route the estate

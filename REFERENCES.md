@@ -53,9 +53,9 @@ material, and none of them is a claim about the quality of the systems described
 The substrate class this repository's claims sit on carries a platform designation published as a separate record,
 [aevov/opensi](https://github.com/aevov/opensi) and rendered as a Space at
 [wpwakanda/opensi](https://huggingface.co/spaces/wpwakanda/opensi). Its
-[DESIGNATION.md](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md) is
-pinned here to commit `ec442ce2111a04d607ee997af6a224718d6d098e`, read on 2026-12-14 as 3,901 bytes with SHA-256
-`8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`. The Space's pages are read at
+[DESIGNATION.md](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md) is
+pinned here to commit `eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0`, read on 2026-12-14 as 8,681 bytes with SHA-256
+`4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`. The Space's pages are read at
 [index.html](https://wpwakanda-opensi.static.hf.space/index.html) and
 [conditions.html](https://wpwakanda-opensi.static.hf.space/conditions.html), both HTTP 200, the Space's project
 root [wpwakanda/opensi](https://huggingface.co/spaces/wpwakanda/opensi) answering HTTP 200 and a page suffix added
@@ -74,7 +74,7 @@ a definition carrying a status on every row rather than an enforceable exclusion
 holds none of the seven conventional labels for the name (`.com`, `.io`, `.ai`, `.net`, `.org`, `.dev`, `.app`),
 all seven of which its inventory reads resolving to registrations the estate does not hold; that record does not
 state that the name is absent from the domain system, and
-[NAME-INVENTORY.md:78](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/NAME-INVENTORY.md#L78)
+[NAME-INVENTORY.md:78](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/NAME-INVENTORY.md#L78)
 gives the narrower read: `.quantum` and `.q` carry no delegation in the root, so the absence of `opensi.quantum`
 from the domain system is a property of those top-level labels and not of the string `opensi`, and the ask for
 `opensi.q` at the resolve route returned no connection, so no answer was returned to grade. The estate's own route
