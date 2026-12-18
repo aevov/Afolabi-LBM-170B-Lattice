@@ -205,7 +205,7 @@ words "SI" or "Open SI", so general, commercial and political use of those words
 The estate holds none of the seven conventional labels for the name, being `.com`, `.io`, `.ai`, `.net`, `.org`,
 `.dev` and `.app`, and the record's inventory reads all seven resolving to registrations this estate does not hold,
 so nothing here says the name is absent from the domain system. What that inventory states is narrower, and it is
-[NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/0daf60f6e52c0bff4bcedd2f79676a471016ccd2/NAME-INVENTORY.md#L79)
+[NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/bc3419ff71ba3170c05f3bdd8a1ed92ca898cbba/NAME-INVENTORY.md#L79)
 read on 2026-12-14: `.quantum` and `.q` carry no delegation in the root, so the absence of `opensi.quantum` from
 the domain system is a property of those top-level labels and not of the string `opensi`, and the ask for
 `opensi.q` at the resolve route returned no connection, so no answer was returned to grade. The route the estate
