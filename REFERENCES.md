@@ -74,7 +74,7 @@ a definition carrying a status on every row rather than an enforceable exclusion
 holds none of the seven conventional labels for the name (`.com`, `.io`, `.ai`, `.net`, `.org`, `.dev`, `.app`),
 all seven of which its inventory reads resolving to registrations the estate does not hold; that record does not
 state that the name is absent from the domain system, and
-[NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/ae35f0997b60a81672ab951a0fd2ad0dbbafb71d/NAME-INVENTORY.md#L79)
+[NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/0daf60f6e52c0bff4bcedd2f79676a471016ccd2/NAME-INVENTORY.md#L79)
 gives the narrower read: `.quantum` and `.q` carry no delegation in the root, so the absence of `opensi.quantum`
 from the domain system is a property of those top-level labels and not of the string `opensi`, and the ask for
 `opensi.q` at the resolve route returned no connection, so no answer was returned to grade. The estate's own route
